@@ -8,7 +8,8 @@
 * [Fill and Stroke](#)
 * [Reference](reference)
 
-Gallery
+***
+## Gallery
 
 * [Background 1](background-1)
 * [Car](car)

@@ -1,7 +1,7 @@
 
 Chitra uses a coordinate system that starts at the top left. The point `(0, 0)` is located at the top left corner. The x-axis goes from left to right, and the y-axis goes from top to bottom.
 
-![Coordinates](/static/images/coordinates.png)
+![Coordinates](https://github.com/aravindavk/chitra-d/blob/main/docs/static/images/coordinates.png?raw=true)
 
 For example, to draw a rectangle starting from `(100, 100)`, set its width to `400` points and height to `200` points. This demonstrates how coordinates and dimensions interact in Chitra.
 

@@ -74,3 +74,49 @@ ctx.rect(0, 0, ctx.width / 2, 200);
 //       X1   Y1   X2               Y2
 ctx.line(100, 100, ctx.width - 200, 100); 
 ```
+
+## height
+
+
+```
+ctx.height;
+```
+
+Returns height of the Paper.
+
+Example:
+
+```d
+// Draw a rectangle that fits half of the paper
+//       X  Y  W    H
+ctx.rect(0, 0, 400, ctx.height / 2);
+
+// Draw vertical line
+//       X1   Y1   X2   Y2
+ctx.line(100, 100, 100, ctx.height - 200); 
+```
+
+## point
+
+```
+ctx.point(x, y);
+```
+
+Draw a point on the Paper. Default width of the point is `1pt`. Customize the width and color using `strokeWeight` and `stroke` commands.
+
+Drawing a point is same as drawing a zero width line with `strokeCap` set to `ROUND`. `point(x, y)` is same as
+
+```d
+ctx.strokeCap(ROUND);
+ctx.line(x, y, x, y); // zero width line
+```
+
+Example:
+
+```d
+ctx.strokeWeight(10);
+ctx.stroke("red");
+ctx.point(100, 100);
+```
+
+![Red Dot](/static/images/point-red-dot.png)

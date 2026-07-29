@@ -24,4 +24,4 @@ void main()
 }
 ```
 
-![Hello Rectangle](/static/images/hello-rect.png)
+![Hello Rectangle](images/hello-rect.png)

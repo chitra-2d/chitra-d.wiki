@@ -119,4 +119,4 @@ ctx.stroke("red");
 ctx.point(100, 100);
 ```
 
-![Red Dot](/static/images/point-red-dot.png)
+![Red Dot](images/point-red-dot.png)

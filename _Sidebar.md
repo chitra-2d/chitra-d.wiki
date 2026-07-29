@@ -1,3 +1,5 @@
+![CHITRA](images/chitra-logo.png)
+
 * [Introduction](#)
 * [Installation](installation)
 * [Drawing Context](drawing-context)

@@ -1,6 +1,6 @@
 # Rainbow Background
 
-![Rainbow background](/static/images/vibgyor.png)
+![Rainbow background](images/rainbow-background.png)
 
 ## Source
 

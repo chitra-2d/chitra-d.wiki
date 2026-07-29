@@ -1,8 +1,5 @@
----
-title: Background 1
-image: /static/images/background1.png
----
+# Background 1
 
-![Random Blues](/static/images/background1.png)
+![Random Blues](images/background1.png)
 
 ## Source

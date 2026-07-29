@@ -1,11 +1,7 @@
----
-title: Tunnel Effect
-image: /static/images/tunnel-effect.png
-rank: 10
----
+# Tunnel Effect
 
 Port of Tunnel Effect example from [PlotDevice](https://plotdevice.io/).
 
-![Tunnel Effect](/static/images/tunnel-effect.png)
+![Tunnel Effect](images/tunnel-effect.png)
 
 ## Source

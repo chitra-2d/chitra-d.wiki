@@ -1,10 +1,10 @@
-## CANVAS
+## Canvas
 [size](#size) &nbsp;&nbsp;
 [width](#width) &nbsp;&nbsp;
 [height](#height) &nbsp;&nbsp;
 [background](#background)
 
-## PRIMITIVES
+## Primitives
 [point](#point) &nbsp;&nbsp;
 [line](#line) &nbsp;&nbsp;
 [rect](#rect) &nbsp;&nbsp;
@@ -13,7 +13,7 @@
 [circle](#circle) &nbsp;&nbsp;
 [polygon](#polygon) &nbsp;&nbsp;
 
-## DRAWING
+## Drawing
 [newPath](#newPath) &nbsp;&nbsp;
 [curveTo](#curveTo) &nbsp;&nbsp;
 [moveTo](#moveTo) &nbsp;&nbsp;
@@ -21,12 +21,21 @@
 [arcTo](#arcTo) &nbsp;&nbsp;
 [drawPath](#drawPath) &nbsp;&nbsp;
 
-## TRANSFORM
+## Transform
 [translate](#translate) &nbsp;&nbsp;
 [rotate](#rotate) &nbsp;&nbsp;
 [scale](#scale) &nbsp;&nbsp;
 
+## Grid
+[grid](#grid) &nbsp;&nbsp;
+[gridCell](#gridCell) &nbsp;&nbsp;
+[gridArea](#gridArea) &nbsp;&nbsp;
+[nextGridCell](#nextGridCell) &nbsp;&nbsp;
+[prevGridCell](#prevGridCell) &nbsp;&nbsp;
 
+## Image
+[image](#image) &nbsp;&nbsp;
+[background](#background) &nbsp;&nbsp;
 
 ### size
 

@@ -3,6 +3,11 @@
 [width](#width) &nbsp;&nbsp;
 [height](#height) &nbsp;&nbsp;
 [background](#background)
+[newDrawing](#newDrawing) &nbsp;&nbsp;
+[newPage](#newPage) &nbsp;&nbsp;
+
+## Export
+[saveAs](#saveAs) &nbsp;&nbsp;
 
 ## Primitives
 [point](#point) &nbsp;&nbsp;
@@ -12,6 +17,12 @@
 [oval](#oval) &nbsp;&nbsp;
 [circle](#circle) &nbsp;&nbsp;
 [polygon](#polygon) &nbsp;&nbsp;
+[triangle](#triangle) &nbsp;&nbsp;
+
+## State
+[saveState](#saveState) &nbsp;&nbsp;
+[restoreState](#restoreState) &nbsp;&nbsp;
+[savedState](#savedState) &nbsp;&nbsp;
 
 ## Drawing
 [newPath](#newPath) &nbsp;&nbsp;
@@ -20,6 +31,11 @@
 [lineTo](#lineTo) &nbsp;&nbsp;
 [arcTo](#arcTo) &nbsp;&nbsp;
 [drawPath](#drawPath) &nbsp;&nbsp;
+
+## Text
+[text](#text) &nbsp;&nbsp;
+[textSize](#textSize) &nbsp;&nbsp;
+[font](#font) &nbsp;&nbsp;
 
 ## Transform
 [translate](#translate) &nbsp;&nbsp;

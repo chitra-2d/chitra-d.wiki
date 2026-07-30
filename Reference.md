@@ -35,7 +35,12 @@
 
 ## Image
 [image](#image) &nbsp;&nbsp;
+[imageSize](#imageSize) &nbsp;&nbsp;
+[imageWidth](#imageWidth) &nbsp;&nbsp;
+[imageHeight](#imageHeight) &nbsp;&nbsp;
 [background](#background) &nbsp;&nbsp;
+[tint](#tint) &nbsp;&nbsp;
+[noTint](#noTint) &nbsp;&nbsp;
 
 ### size
 

@@ -9,6 +9,25 @@
 ## Export
 [saveAs](#saveAs) &nbsp;&nbsp;
 
+## Units
+[px](#px) &nbsp;&nbsp;
+[pt](#pt) &nbsp;&nbsp;
+[cm](#cm) &nbsp;&nbsp;
+[inch](#inch) &nbsp;&nbsp;
+[mm](#mm) &nbsp;&nbsp;
+[degrees](#degrees) &nbsp;&nbsp;
+[radians](#radians) &nbsp;&nbsp;
+
+## Colors
+[fill](#fill) &nbsp;&nbsp;
+[stroke](#stroke) &nbsp;&nbsp;
+[fillOpacity](#fillOpacity) &nbsp;&nbsp;
+[strokeOpacity](#strokeOpacity) &nbsp;&nbsp;
+[noFill](#noFill) &nbsp;&nbsp;
+[noStroke](#noStroke) &nbsp;&nbsp;
+[tint](#tint) &nbsp;&nbsp;
+[background](#background) &nbsp;&nbsp;
+
 ## Primitives
 [point](#point) &nbsp;&nbsp;
 [line](#line) &nbsp;&nbsp;

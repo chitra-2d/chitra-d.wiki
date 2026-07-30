@@ -1,4 +1,10 @@
-## size
+## Canvas
+[size](#size) &nbsp;&nbsp;
+[width](#width) &nbsp;&nbsp;
+[height](#height) &nbsp;&nbsp;
+[background](#background)
+
+### size
 
 ```
 ctx.size(PAPER);
@@ -54,7 +60,7 @@ auto ctx = new Chitra;
 auto img = ctx.imageSize("tiger.png");
 ctx.size(img.width, img.height);
 ```
-## width
+### width
 
 
 ```
@@ -75,7 +81,7 @@ ctx.rect(0, 0, ctx.width / 2, 200);
 ctx.line(100, 100, ctx.width - 200, 100); 
 ```
 
-## height
+### height
 
 
 ```
@@ -96,7 +102,7 @@ ctx.rect(0, 0, 400, ctx.height / 2);
 ctx.line(100, 100, 100, ctx.height - 200); 
 ```
 
-## point
+### point
 
 ```
 ctx.point(x, y);

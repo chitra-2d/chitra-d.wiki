@@ -1,8 +1,32 @@
-## Canvas
+## CANVAS
 [size](#size) &nbsp;&nbsp;
 [width](#width) &nbsp;&nbsp;
 [height](#height) &nbsp;&nbsp;
 [background](#background)
+
+## PRIMITIVES
+[point](#point) &nbsp;&nbsp;
+[line](#line) &nbsp;&nbsp;
+[rect](#rect) &nbsp;&nbsp;
+[square](#square) &nbsp;&nbsp;
+[oval](#oval) &nbsp;&nbsp;
+[circle](#circle) &nbsp;&nbsp;
+[polygon](#polygon) &nbsp;&nbsp;
+
+## DRAWING
+[newPath](#newPath) &nbsp;&nbsp;
+[curveTo](#curveTo) &nbsp;&nbsp;
+[moveTo](#moveTo) &nbsp;&nbsp;
+[lineTo](#lineTo) &nbsp;&nbsp;
+[arcTo](#arcTo) &nbsp;&nbsp;
+[drawPath](#drawPath) &nbsp;&nbsp;
+
+## TRANSFORM
+[translate](#translate) &nbsp;&nbsp;
+[rotate](#rotate) &nbsp;&nbsp;
+[scale](#scale) &nbsp;&nbsp;
+
+
 
 ### size
 

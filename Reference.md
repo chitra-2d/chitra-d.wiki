@@ -21,8 +21,8 @@
 ## Colors
 [fill](#fill) &nbsp;&nbsp;
 [stroke](#stroke) &nbsp;&nbsp;
-[fillOpacity](#fillOpacity) &nbsp;&nbsp;
-[strokeOpacity](#strokeOpacity) &nbsp;&nbsp;
+[fillAlpha](#fillAlpha) &nbsp;&nbsp;
+[strokeAlpha](#strokeAlpha) &nbsp;&nbsp;
 [noFill](#noFill) &nbsp;&nbsp;
 [noStroke](#noStroke) &nbsp;&nbsp;
 [tint](#tint) &nbsp;&nbsp;

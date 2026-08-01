@@ -22,11 +22,11 @@ void main()
 
 ## Sponsors
 
-<a href="https://kadalu.tech"><img src="https://github.com/aravindavk/chitra-d/raw/main/static/kadalu-technologies-logo.svg" alt="Kadalu Technologies" width="200"/></a>
+<a href="https://kadalu.tech" style="display: block; float: left; margin-right: 200px"><img src="https://github.com/aravindavk/chitra-d/raw/main/static/kadalu-technologies-logo.svg" alt="Kadalu Technologies" height="100"/></a>
+<a href="https://fossunited.org" style="display: block; float: left"><img src="https://github.com/aravindavk/chitra-d/raw/main/static/FOSS%20United%20Logo%20Black.png" alt="FOSS United" height="100"/></a>
 
-<a href="https://fossunited.org"><img src="https://github.com/aravindavk/chitra-d/raw/main/static/FOSS%20United%20Logo%20Black.png" alt="FOSS United" width="200"/></a>
+Thanks to the supporters who sponsored the Chitra project. If you use the Chitra project or are interested in helping it, a contribution would mean A **LOT** to me. With your help, I can continue my work sustainably. Thank you for your continued support!
 
-Thanks to the supporters who sponsored the Chitra project. If you use the Chitra project or are interested in helping it, a contribution would mean A LOT to me. With your help, I can continue my work sustainably. Thank you for your continued support!
-
+<a href="https://github.com/sponsors/aravindavk">Sponsor</a>
 
 

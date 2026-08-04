@@ -14,16 +14,16 @@ ctx.saveAs("output/hello.png")
 Set the font family, size, and color by calling the respective commands before the text command.
 
 ```d
-ctx.font("American Typewriter", 20);
+font("American Typewriter", 20);
 // Same as above
-// ctx.font("American Typewriter");
-// ctx.fontSize(20);
-ctx.fill("blue");
-ctx.text("Hello World!", 100, 100);
-ctx.saveAs("output/text_doc.png");
+// font("American Typewriter");
+// fontSize(20);
+fill("blue");
+text("Hello World!", 100, 100);
 ```
 
-<IMG>
+![Customization](https://raw.githubusercontent.com/aravindavk/chitra-docs-illustrations/refs/heads/main/output/customize-text.png)
+([Source](https://github.com/aravindavk/chitra-docs-illustrations/blob/main/text_customize.d))
 
 Named font sizes are supported. Like `font("Quicksand", XXLARGE)`. Supported font sizes are: `XXSMALL`, `XSMALL`, `SMALL`, `MEDIUM`, `LARGE`, `XLARGE`, `XXLARGE`, `SMALLER`, `LARGER`.
 

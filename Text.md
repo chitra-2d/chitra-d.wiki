@@ -42,7 +42,9 @@ fill("black");
 text("Thing", 50, 150);
 ```
 
-<IMG>
+![Highlighted Text](https://raw.githubusercontent.com/aravindavk/chitra-docs-illustrations/refs/heads/main/output/highlighted-text.png)
+
+([Source](https://github.com/aravindavk/chitra-docs-illustrations/blob/main/text_highlighted.d))
 
 ## Text Box
 Specify the width and height while drawing the text to draw the text in the given bounding box. For example, to draw the text in a 500x400 box.

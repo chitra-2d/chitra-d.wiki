@@ -109,8 +109,12 @@ Chitra supports rendering the Unicode text.
 
 ```d
 font("Gubbi", 20);
-text("ಚಿತ್ರ ಕ್ಕೆ ಕನ್ನಡದಲ್ಲಿ ಬರೆಯೋದಕ್ಕೆ ಬರುತ್ತದೆ.", 50, 50, 500, 200);
+text("ಚಿತ್ರ ಕ್ಕೆ ಕನ್ನಡದಲ್ಲಿ ಬರೆಯೋದಕ್ಕೆ ಬರುತ್ತದೆ.", 50, 50, 200, 200);
 ```
+
+![Unicode Kannada](https://raw.githubusercontent.com/aravindavk/chitra-docs-illustrations/refs/heads/main/output/text-unicode-kannada.png)
+
+([Source](https://github.com/aravindavk/chitra-docs-illustrations/blob/main/text_unicode.d))
 
 ## Syntax highlighting
 Internally, Chitra uses the Pygments library (Python) to convert code to Pango markup. Install Pygments if it is not already installed. Make sure the `pygmentize` command is available in the system path. 
@@ -118,7 +122,7 @@ Internally, Chitra uses the Pygments library (Python) to convert code to Pango m
 Enable syntax highlighting before calling the text command. It supports GitHub Markdown syntax.
 
 ```d
-string content = "
+string content = q"[
 Hello Code
 
 \```d
@@ -126,11 +130,12 @@ import std.stdio;
 
 void main()
 {
-    writeln(\"Hello World\");
+    writeln("Hello World");
 }
 \```
+
 Text after the code.
-";
+]";
 syntaxHighlight(true, theme: EMACS);
 text(content, 50, 50, 500, 400);
 ```

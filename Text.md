@@ -92,10 +92,14 @@ ctx.text(ctx.overflowText, frame2);
 Sometimes, we need to know the width and height of the text to arrange it or align it. Use the textSize command to know the width and height of text before drawing. The following example shows how to centre the text in the box.
 
 ```d
-auto s = textSize("Hello World!");
-//      TEXT               X                                     Y
-text("Hello World!", (ctx.width - s.width)/2, (ctx.height - s.height)/2);
+auto s = textSize("A");
+//   TEXT X                          Y
+text("A", (ctx.width - s.width) / 2, (ctx.height - s.height) / 2);
 ```
+
+![Text Size](https://raw.githubusercontent.com/aravindavk/chitra-docs-illustrations/refs/heads/main/output/text-size.png)
+
+([Source](https://github.com/aravindavk/chitra-docs-illustrations/blob/main/text_size.d))
 
 ## Escaping < and >
 Chitra uses Pango markup, and all text customizations are converted to it. The rendering fails if it contains these symbols. Escape < to `&lt;` and > to `&gt;`. For example, a &gt; b to write a > b.

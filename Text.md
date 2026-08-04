@@ -2,8 +2,10 @@ Draw text starting from the given x and y coordinates using the text command. Fo
 
 ```d
 auto ctx = new Chitra;
+ctx.background(255);  // White background
+ctx.noStroke;
 ctx.text("Hello World!", 100, 100);
-ctx.saveAs("hello.png");
+ctx.saveAs("output/hello.png")
 ```
 
 <IMG>
@@ -12,12 +14,13 @@ ctx.saveAs("hello.png");
 Set the font family, size, and color by calling the respective commands before the text command.
 
 ```d
-font("American Typewriter", 20);
+ctx.font("American Typewriter", 20);
 // Same as above
-// font("American Typewriter");
-// fontSize(20);
-fill("blue");
-text("Hello World!", 100, 100);
+// ctx.font("American Typewriter");
+// ctx.fontSize(20);
+ctx.fill("blue");
+ctx.text("Hello World!", 100, 100);
+ctx.saveAs("output/text_doc.png");
 ```
 
 <IMG>

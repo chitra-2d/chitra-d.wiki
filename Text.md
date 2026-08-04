@@ -19,7 +19,7 @@ font("American Typewriter", 20);
 // font("American Typewriter");
 // fontSize(20);
 fill("blue");
-text("Hello World!", 100, 100);
+text("Hello World!", 50, 50);
 ```
 
 ![Customization](https://raw.githubusercontent.com/aravindavk/chitra-docs-illustrations/refs/heads/main/output/customize-text.png)

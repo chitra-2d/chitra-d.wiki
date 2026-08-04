@@ -6,6 +6,7 @@
 * [Coordinate system and the Paper sizes](coordinate-system-and-the-paper-sizes)
 * [Units](units)
 * [Hello Rectangle](hello-rectangle)
+* [Text](text)
 * [Exporting](exporting)
 * [Fill and Stroke](#)
 * [Reference](reference)

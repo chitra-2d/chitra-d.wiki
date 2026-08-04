@@ -1,6 +1,6 @@
 ![CHITRA](images/chitra-logo.png)
 
-* [Introduction](#)
+* [Introduction](Introduction)
 * [Installation](installation)
 * [Drawing Context](drawing-context)
 * [Coordinate system and the Paper sizes](coordinate-system-and-the-paper-sizes)

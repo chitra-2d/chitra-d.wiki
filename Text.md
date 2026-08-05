@@ -63,7 +63,9 @@ textAlign(JUSTIFY);
 text(readText("article.txt"), 50, 50, 500, 400);
 ```
 
-<IMG>
+![Text Align](https://raw.githubusercontent.com/aravindavk/chitra-docs-illustrations/refs/heads/main/output/text-align.png)
+
+([Source](https://github.com/aravindavk/chitra-docs-illustrations/blob/main/text_align.d))
 
 ### Text Outlines
 Disable the fill and use the stroke to draw the text outlines
@@ -74,7 +76,9 @@ stroke("blue");
 text("Hello World!", 50, 50);
 ```
 
-<IMG>
+![Outline](https://raw.githubusercontent.com/aravindavk/chitra-docs-illustrations/refs/heads/main/output/text-outline.png)
+
+([Source](https://github.com/aravindavk/chitra-docs-illustrations/blob/main/text_outlines.d))
 
 ### Overflow Text
 When the width and height are specified, the full text may not fit the bounding box. Chitra remembers the extra text and can retrieve it using the `overflowText` command.

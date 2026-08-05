@@ -93,7 +93,7 @@ ctx.text(ctx.overflowText, frame2);
 <IMG>
 
 ## Text Size
-Sometimes, we need to know the width and height of the text to arrange it or align it. Use the textSize command to know the width and height of text before drawing. The following example shows how to centre the text in the box.
+Sometimes, we need to know the width and height of the text to arrange it or align it. Use the textSize command to know the width and height of text before drawing. The following example shows how to centre the text in the box. Make sure to apply the text properties and styles needed before calling the `textSize` command.
 
 ```d
 auto s = textSize("A");

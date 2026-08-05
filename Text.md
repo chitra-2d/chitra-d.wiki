@@ -121,30 +121,32 @@ text("ಚಿತ್ರ ಕ್ಕೆ ಕನ್ನಡದಲ್ಲಿ ಬರೆಯ�
 ([Source](https://github.com/aravindavk/chitra-docs-illustrations/blob/main/text_unicode.d))
 
 ## Syntax highlighting
-Internally, Chitra uses the Pygments library (Python) to convert code to Pango markup. Install Pygments if it is not already installed. Make sure the `pygmentize` command is available in the system path. 
+Internally, Chitra uses the [Pygments](https://pygments.org) library (Python) to convert code to Pango markup. Install Pygments (`pip install pygments`) if it is not already installed. Make sure the `pygmentize` command is available in the system path. 
 
 Enable syntax highlighting before calling the text command. It supports GitHub Markdown syntax.
 
-```d
+````d
 string content = q"[
 Hello Code
 
-\```d
+```d
 import std.stdio;
 
 void main()
 {
     writeln("Hello World");
 }
-\```
+```
 
 Text after the code.
 ]";
 syntaxHighlight(true, theme: EMACS);
 text(content, 50, 50, 500, 400);
-```
+````
 
-<IMG>
+![Syntax Highlight](https://raw.githubusercontent.com/aravindavk/chitra-docs-illustrations/refs/heads/main/output/text-syntax-highlight.png)
+
+([Source](https://github.com/aravindavk/chitra-docs-illustrations/blob/main/text_syntax_highlight.d))
 
 ## Text Styles
 Chitra supports creating reusable styles using the `newTextStyle` command. By default, Chitra provides the following text styles. More styles can be added as needed.

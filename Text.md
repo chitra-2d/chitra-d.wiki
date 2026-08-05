@@ -1,14 +1,13 @@
-Draw text starting from the given x and y coordinates using the text command. For example, the command below shows how to draw the text and save it as a PNG image.
+Draw text starting from the given x and y coordinates using the text command.
 
 ```d
-auto ctx = new Chitra;
-ctx.background(255);  // White background
-ctx.noStroke;
-ctx.text("Hello World!", 100, 100);
-ctx.saveAs("output/hello.png")
+//   TEXT            X    Y
+text("Hello World!", 100, 100);
 ```
 
-<IMG>
+![Default Text Settings](https://raw.githubusercontent.com/aravindavk/chitra-docs-illustrations/refs/heads/main/output/text-default.png)
+
+([Source](https://github.com/aravindavk/chitra-docs-illustrations/blob/main/text_default.d))
 
 ## Customization
 Set the font family, size, and color by calling the respective commands before the text command.
@@ -23,6 +22,7 @@ text("Hello World!", 50, 50);
 ```
 
 ![Customization](https://raw.githubusercontent.com/aravindavk/chitra-docs-illustrations/refs/heads/main/output/customize-text.png)
+
 ([Source](https://github.com/aravindavk/chitra-docs-illustrations/blob/main/text_customize.d))
 
 Named font sizes are supported. Like `font("Quicksand", XXLARGE)`. Supported font sizes are: `XXSMALL`, `XSMALL`, `SMALL`, `MEDIUM`, `LARGE`, `XLARGE`, `XXLARGE`, `SMALLER`, `LARGER`.

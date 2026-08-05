@@ -106,7 +106,7 @@ text("A", (ctx.width - s.width) / 2, (ctx.height - s.height) / 2);
 ([Source](https://github.com/aravindavk/chitra-docs-illustrations/blob/main/text_size.d))
 
 ## Escaping < and >
-Chitra uses Pango markup, and all text customizations are converted to it. The rendering fails if it contains these symbols. Escape < to `&lt;` and > to `&gt;`. For example, a &gt; b to write a > b.
+Chitra uses Pango markup, and all text customizations are converted to it. The rendering fails if it contains these symbols. Escape < to `&lt;` and > to `&gt;`. For example, `a &gt; b` to write `a > b`.
 
 ## Unicode text
 Chitra supports rendering the Unicode text.

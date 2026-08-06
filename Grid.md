@@ -1,3 +1,5 @@
+Grid is a powerful way to arrange elements on the canvas. Chitra provides an easy way to define and access grids.
+
 ## Create a grid
 
 ```d
@@ -8,6 +10,12 @@ grid(3,    2);
 ![Grid](https://raw.githubusercontent.com/aravindavk/chitra-docs-illustrations/refs/heads/main/output/grid.png)
 
 ([Source](https://github.com/aravindavk/chitra-docs-illustrations/blob/main/grid.d))
+
+Chitra supports creating any number of grids by giving a unique name. Specify the name in all the grid commands.
+
+```d
+grid("g2", 3, 2);
+```
 
 ## Create a grid with Gap
 
@@ -34,6 +42,9 @@ gridSize(130, 130, 240, 240); // Creates grid within this box
 ([Source](https://github.com/aravindavk/chitra-docs-illustrations/blob/main/grid_position.d))
 
 ## Accessing a Grid cell by its number
+Any grid cell can be accessed by its number. Grid cell numbering starts from the top left. Once each row is complete, the next cell is counted from left to right.
+
+Grid cell or area can be accessed using the `gridCell` or `gridArea` commands. Both these commands return the Box object with x, y, width and height properties.
 
 ```d
 //   COLS  ROWS  GAP
@@ -92,6 +103,7 @@ foreach(i; 0 .. 7)
 ([Source](https://github.com/aravindavk/chitra-docs-illustrations/blob/main/named_grid.d))
 
 ## Drawing Grid outlines
+For draft work, outlines are often needed. Show the grid outlines using the `gridOutlines` command.
 
 ```d
 // First Grid

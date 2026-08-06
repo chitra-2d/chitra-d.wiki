@@ -90,3 +90,31 @@ foreach(i; 0 .. 7)
 ![Named Grid](https://raw.githubusercontent.com/aravindavk/chitra-docs-illustrations/refs/heads/main/output/named-grid.png)
 
 ([Source](https://github.com/aravindavk/chitra-docs-illustrations/blob/main/named_grid.d))
+
+## Drawing Grid outlines
+
+```d
+// First Grid
+grid(3, 2, gap: 20);
+//       X  Y  W          H
+gridSize(0, 0, width / 2, height);
+
+// Second Grid
+grid("g2", 3, 2, gap: 20);
+//       NAME  X          Y  W          H
+gridSize("g2", width / 2, 0, width / 2, height);
+
+// Grid Outline Color
+stroke("#00B9F0");
+
+// Solid outline for the first grid
+gridOutlines;
+
+// Dashed outline for the second grid
+lineDash(4);
+gridOutlines("g2");
+```
+
+![Grid Outlines](https://raw.githubusercontent.com/aravindavk/chitra-docs-illustrations/refs/heads/main/output/grid-outlines.png)
+
+([Source](https://github.com/aravindavk/chitra-docs-illustrations/blob/main/grid_outlines.d))

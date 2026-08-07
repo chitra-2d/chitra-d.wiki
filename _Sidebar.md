@@ -15,13 +15,19 @@
 * [Gallery](Gallery)
 
 ***
-## Gallery
+## [Gallery](Gallery)
 
-* [Background 1](background-1)
-* [Car](car)
-* [Clouds](clouds)
-* [Distance](distance)
-* [Rainbow Background](rainbow-background)
-* [Random Blues](random-blues)
-* [Tunnel Effect](tunnel-effect)
-* [UUID Thumbnail](uuid-thumbnail)
+* [Background 1](Gallery:-Background-1)
+* [Car](Gallery:-Car)
+* [Clouds](Gallery:-Clouds)
+* [Distance](Gallery:-Distance)
+* [Rainbow Background](Gallery:-Rainbow-background)
+* [Random Blues](Gallery:-Random-Blues)
+* [Tunnel Effect](Gallery:-Tunnel-effect)
+* [UUID Thumbnail](Gallery:-UUID-thumbnail)
+* [Text Two Colors](Gallery:-Text-Two-Colors)
+* [Text Expanding](Gallery:-Text-Expanding)
+* [Cars 2](Gallery:-Cars-2)
+* [Find Vowels](Gallery:-Find-Vowels)
+* [Prime Numbers](Gallery:-Prime-Numbers)
+* [Code Highlight Terminal](Gallery:-Code-Highlight-Terminal)

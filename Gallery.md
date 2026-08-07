@@ -24,7 +24,6 @@ Collection of the artworks created using Chitra
             <br><strong>Cars 2</strong>
         </td>
     </tr>
-
     <tr>
         <td width="33%" align="center">
             <a href="https://github.com/aravindavk/chitra-d/wiki/Gallery:-Vowels">
@@ -48,5 +47,4 @@ Collection of the artworks created using Chitra
             <br><strong>Code highlight in Terminal Window</strong>
         </td>
     </tr>
-
 </table>

@@ -12,6 +12,7 @@
 * [Exporting](exporting)
 * [Fill and Stroke](#)
 * [Reference](reference)
+* [Gallery](Gallery)
 
 ***
 ## Gallery

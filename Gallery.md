@@ -25,7 +25,7 @@ Collection of the artworks created using Chitra
     </tr>
     <tr>
         <td width="33%" align="center">
-            <a href="Gallery%3A-Vowels">
+            <a href="Gallery%3A-Find-Vowels">
                 <img src="https://raw.githubusercontent.com/aravindavk/chitra-docs-illustrations/refs/heads/main/output/thumbs/vowels.png"
                      alt="Find Vowels" width="100%"/>
             </a>

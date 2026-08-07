@@ -24,4 +24,29 @@ Collection of the artworks created using Chitra
             <br><strong>Cars 2</strong>
         </td>
     </tr>
+
+    <tr>
+        <td width="33%" align="center">
+            <a href="https://github.com/aravindavk/chitra-d/wiki/Gallery:-Vowels">
+                <img src="https://raw.githubusercontent.com/aravindavk/chitra-docs-illustrations/refs/heads/main/output/thumbs/vowels.png"
+                     alt="Find Vowels" width="100%"/>
+            </a>
+            <br><strong>Find Vowels</strong>
+        </td>
+        <td width="33%" align="center">
+            <a href="https://github.com/aravindavk/chitra-d/wiki/Gallery:-Prime-numbers">
+                <img src="https://raw.githubusercontent.com/aravindavk/chitra-docs-illustrations/refs/heads/main/output/thumbs/prime-numbers.png"
+                     alt="Prime numbers" width="100%"/>
+            </a>
+            <br><strong>Prime numbers between 1 - 100</strong>
+        </td>
+        <td width="33%" align="center">
+            <a href="https://github.com/aravindavk/chitra-d/wiki/Gallery:-Terminal">
+                <img src="https://raw.githubusercontent.com/aravindavk/chitra-docs-illustrations/refs/heads/main/output/thumbs/terminal.png"
+                     alt="Terminal" width="100%"/>
+            </a>
+            <br><strong>Code highlight in Terminal Window</strong>
+        </td>
+    </tr>
+
 </table>

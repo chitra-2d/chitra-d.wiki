@@ -29,4 +29,12 @@ Thanks to the supporters who sponsored the Chitra project. If you use the Chitra
 
 <a href="https://github.com/sponsors/aravindavk">Sponsor</a>
 
+## Blog Posts
 
+* Generating 5mm dot pages using Chitra https://aravindavk.in/blog/5mm-dot-pages-using-chitra (Shared earlier in this forum; added here to keep the links together)
+* Distance between two points https://aravindavk.in/blog/distance-between-two-points
+* Tinted Images - Chitra https://aravindavk.in/blog/tinted-images
+* Half-Tinted Magic: How to Add a Color Tint to Just Part of an Image https://aravindavk.in/blog/half-tinted-magic
+* Perfect Fit Every Time: Automatically Resize Text https://aravindavk.in/blog/auto-resize-text-chitra
+* Paper Elephant - Chitra https://aravindavk.in/blog/paper-elephant-chitra
+* Highlight your Code with Chitra's New Syntax Highlighting Feature! https://aravindavk.in/blog/syntax-highlighting-chitra

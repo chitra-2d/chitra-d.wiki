@@ -19,6 +19,10 @@ while (x < 600)
 saveAs("expanding_rect.gif");
 ```
 
+![Expanding Rect](https://raw.githubusercontent.com/aravindavk/chitra-docs-illustrations/refs/heads/main/output/expanding-rect.gif)
+
+[Source](https://github.com/aravindavk/chitra-docs-illustrations/blob/main/expanding_rect.d)
+
 To clear the canvas after drawing a frame, pass `clear: true` while calling the `endFrame` command.
 
 ```d
@@ -33,6 +37,10 @@ while (x < 600)
 }
 saveAs("moving_rect.gif");
 ```
+
+![Expanding Rect](https://raw.githubusercontent.com/aravindavk/chitra-docs-illustrations/refs/heads/main/output/moving-rect.gif)
+
+[Source](https://github.com/aravindavk/chitra-docs-illustrations/blob/main/moving_rect.d)
 
 It is possible to customise the frame duration of each frame by specifying `frameDuration` before calling the `endFrame` command. Once set, the same frame duration will be applied to all future frames. To set a Frame duration for all frames, call `frameDuration` before starting any frames or call the  `frameRate` command.
 
@@ -56,6 +64,10 @@ while (x < width - 100)
 saveAs("moving_rect.gif");
 ```
 
+![Expanding Rect](https://raw.githubusercontent.com/aravindavk/chitra-docs-illustrations/refs/heads/main/output/expanding-rect-with-pause.gif)
+
+[Source](https://github.com/aravindavk/chitra-docs-illustrations/blob/main/expanding_rect_with_pause.d)
+
 Chitra provides text variables that can be used within the text; the following variables are available for use with animation.
 
 ```
@@ -67,6 +79,15 @@ Example:
 ```
 text("{{ currentFrame }}/{{ totalFrames }}", 10, 10);
 ```
+
+To disable loop while saving GIF.
+
+```
+```
+
+![Expanding Rect](https://raw.githubusercontent.com/aravindavk/chitra-docs-illustrations/refs/heads/main/output/moving-rect-no-loop.gif)
+
+[Source](https://github.com/aravindavk/chitra-docs-illustrations/blob/main/moving_rect.d)
 
 Supported save formats:
 

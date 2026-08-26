@@ -9,14 +9,14 @@ Chitra will create a PNG image for each frame in the `.frames` directory. These 
 ```d
 background("white");
 noStroke;
-while (x < 600)
+auto x = 0;
+foreach(i; 0 .. 60)
 {
-    x = 100;
-    rect(x, 100, 100);
+    rect(x, 20, 20);
     endFrame;
-    x += 20;
+    x += 10;
 }
-saveAs("expanding_rect.gif");
+saveAs("expanding-rect.gif");
 ```
 
 ![Expanding Rect](https://raw.githubusercontent.com/aravindavk/chitra-docs-illustrations/refs/heads/main/output/expanding-rect.gif)
@@ -26,16 +26,16 @@ saveAs("expanding_rect.gif");
 To clear the canvas after drawing a frame, pass `clear: true` while calling the `endFrame` command.
 
 ```d
-while (x < 600)
+auto x = 0;
+foreach(i; 0 .. 60)
 {
-  background("white");
-  noStroke;
-    x = 100;
-    rect(x, 100, 100);
+    background("white");
+    noStroke;
+    rect(x, 20, 20);
     endFrame(clear: true);
-    x += 20;
+    x += 10;
 }
-saveAs("moving_rect.gif");
+saveAs("moving-rect.gif");
 ```
 
 ![Expanding Rect](https://raw.githubusercontent.com/aravindavk/chitra-docs-illustrations/refs/heads/main/output/moving-rect.gif)
@@ -45,23 +45,23 @@ saveAs("moving_rect.gif");
 It is possible to customise the frame duration of each frame by specifying `frameDuration` before calling the `endFrame` command. Once set, the same frame duration will be applied to all future frames. To set a Frame duration for all frames, call `frameDuration` before starting any frames or call the  `frameRate` command.
 
 ```d
-frameDuration(1); // Set default frame duration OR use `frameRate`
-while (x < width - 100)
+frameRate(10); // Set default frame rate
+auto x = 0;
+foreach (i; 0 .. 60)
 {
-    x = 100;
-    rect(x, 100, 100);
+    rect(x, 20, 20);
     // Change the frame duration for the 7th frame
-    if (currentFrame == 7)
+    if (i == 7)
         frameDuration(2);
 
-    endFrame(clear: true);
-    x += 20;
+    endFrame;
+    x += 10;
     // Reset the frame duration to
     // default for the future frames
-    frameDuration(1);
+    frameRate(10);
 }
 
-saveAs("moving_rect.gif");
+saveAs("expanding-rect-with-pause.gif");
 ```
 
 ![Expanding Rect](https://raw.githubusercontent.com/aravindavk/chitra-docs-illustrations/refs/heads/main/output/expanding-rect-with-pause.gif)
@@ -83,6 +83,7 @@ text("{{ currentFrame }}/{{ totalFrames }}", 10, 10);
 To disable loop while saving GIF.
 
 ```
+saveAs("moving-rect-no-loop.gif");
 ```
 
 ![Expanding Rect](https://raw.githubusercontent.com/aravindavk/chitra-docs-illustrations/refs/heads/main/output/moving-rect-no-loop.gif)

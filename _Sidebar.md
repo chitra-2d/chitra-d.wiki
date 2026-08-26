@@ -11,6 +11,7 @@
 * [Text](text)
 * [Exporting](exporting)
 * [Fill and Stroke](#)
+* [Animation](Animation)
 * [Reference](reference)
 * [Gallery](Gallery)
 

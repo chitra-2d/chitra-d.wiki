@@ -11,6 +11,7 @@
 * [Text](text)
 * [Exporting](exporting)
 * [Fill and Stroke](#)
+* [QR Code Images](QR-Code-Images)
 * [Animation](Animation)
 * [Reference](reference)
 * [Gallery](Gallery)

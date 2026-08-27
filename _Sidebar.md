@@ -34,3 +34,4 @@
 * [Prime Numbers](Gallery%3A-Prime-Numbers)
 * [Code Highlight Terminal](Gallery%3A-Code-Highlight-Terminal)
 * [QR Poster](Gallery%3A-QR-Poster)
+* [Closest Point](Gallery%3A-Closest-Point)

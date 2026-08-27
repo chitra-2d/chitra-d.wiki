@@ -115,5 +115,13 @@ Collection of the artworks created using Chitra
             <br><strong>QR Poster</strong>
         </td>
     </tr>
-
+    <tr>
+        <td width="33%" align="center">
+            <a href="Gallery%3A-Closest-Point">
+                <img src="https://raw.githubusercontent.com/aravindavk/chitra-docs-illustrations/refs/heads/main/output/thumbs/closest-point.png"
+                     alt="Closest Point" width="100%"/>
+            </a>
+            <br><strong>Closest Point</strong>
+        </td>
+    </tr
 </table>

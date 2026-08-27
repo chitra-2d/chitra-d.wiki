@@ -107,6 +107,13 @@ Collection of the artworks created using Chitra
             </a>
             <br><strong>UUID Thumbnail</strong>
         </td>
+        <td width="33%" align="center">
+            <a href="Gallery%3A-QR-Poster">
+                <img src="https://raw.githubusercontent.com/aravindavk/chitra-docs-illustrations/refs/heads/main/output/thumbs/qr-poster.png"
+                     alt="QR Poster" width="100%"/>
+            </a>
+            <br><strong>QR Poster</strong>
+        </td>
     </tr>
 
 </table>
